@@ -1,5 +1,37 @@
 # Steam Featured Games Impact Tracker
 
+---
+
+# Implementation Progress
+
+## Session 1 — May 20, 2026
+
+### ✅ Completed
+- **Environment setup**: Python venv configured with `requests`, `beautifulsoup4`, `json`.
+- **Scraper prototype**: `src/extract/scraping_homepage.py` functional.
+  - Fetches Steam homepage and extracts featured games from `special_offers` section.
+  - Parses two card types: spotlight deals and daily deals.
+  - Extracts: `app_id`, `name`, `discount_percent`, `original_price`, `discounted_price`, `game_url`, `collected_at`.
+- **Data normalization**: Added utility functions `parse_price()`, `parse_discount()`, `get_currency()`.
+  - Handles whitespace normalization (including non-breaking spaces `\u00A0`).
+  - Converts price strings to floats, discount percentages to integers.
+- **Bronze layer**: Raw JSON snapshot saved to `data/raw/homepage/special_offers/<timestamp>/featured_games.json`.
+  - Also saves HTML snapshot of parsed section for debugging.
+- **Encoding & format**: JSON output uses UTF-8 encoding with `ensure_ascii=False` for readability.
+
+### 🚧 Next Steps
+1. Implement **Player Activity API pipeline** (`src/extract/players.py`) using `GetNumberOfCurrentPlayers` with `STEAM_API_KEY`.
+2. Design PostgreSQL schema and implement `load/` layer.
+3. Combine scraped featured games + API player counts into `featured_events` table.
+4. Automate with cron scheduling.
+
+### Notes
+- HTML structure from Steam may change; sélecteurs are documented in code for maintenance.
+- No logging layer yet; plan to add before cron automation.
+- Tests/validation for `app_id` extraction recommended before DB insertion.
+
+---
+
 ## Project Overview
 
 Personal data engineering project built to:
