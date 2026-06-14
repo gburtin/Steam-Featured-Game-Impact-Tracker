@@ -40,7 +40,7 @@ def get_api_key():
 	return api_key
 
 if __name__ == "__main__":
-	app_ids = [3527290]  # Example app IDs
+	app_ids = [3527290]  # Example PEAK app ID
 	for app_id in app_ids:
 		count = get_number_of_current_players(app_id, get_api_key())
 		print(f"PEAK ({app_id}) - Current Players: {count}")

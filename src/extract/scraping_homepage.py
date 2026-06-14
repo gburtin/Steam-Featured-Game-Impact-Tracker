@@ -165,6 +165,8 @@ def scrape_steam_homepage():
 	# imprimer discounts_section dans un fichier pour debug
 	with open(f"{output_dir}/special_offers_section_snapshot.html", 'w', encoding='utf-8') as f:
 		f.write(discounts_section.prettify())
+	
+	return games_data
 
 if __name__ == "__main__":
 	scrape_steam_homepage()
