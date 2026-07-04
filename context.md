@@ -1,5 +1,10 @@
 # Steam Featured Games Impact Tracker
 
+# Summary for CV
+Steam Promotion Impact Tracker
+
+Conception d'un pipeline ETL permettant de collecter quotidiennement les jeux mis en avant sur Steam, d'historiser les données de fréquentation et de mesurer l'impact des promotions sur l'activité des joueurs. Développement sous Python, PostgreSQL et Docker avec modélisation relationnelle et automatisation des traitements.
+
 ---
 
 # Implementation Progress
