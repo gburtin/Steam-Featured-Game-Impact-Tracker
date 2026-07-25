@@ -96,6 +96,7 @@ Current Players: 12453
 Discount: 50%
 ```
 
+
 ## JOUR 2 — Design SQL + PostgreSQL
 ### Objectif
 
