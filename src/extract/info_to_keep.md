@@ -12,6 +12,8 @@ developers
 
 publishers
 
+is_free
+
 price_overview (currency, initial, final, discount_percent)
 
 release_date

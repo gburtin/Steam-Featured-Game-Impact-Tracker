@@ -13,7 +13,9 @@ GetAppListUrl = "https://api.steampowered.com/IStoreService/GetAppList/v1/"
 def get_app_details(app_id):
 	"""Gets the details of a specific app on Steam. This API is now rate limited to 200 requests per 5 minutes."""
 	params = {
-		"appids": app_id
+		"appids": app_id,
+		"cc": "fr", # "cc": "fr", # Country code for France for EU currency and EU store availability
+		"l": "english" # "l": "english" for English language of description
 	}
 	response = requests.get(GetAppDetailsUrl, params=params)
 	if response.status_code == 200:
