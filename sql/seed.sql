@@ -1,0 +1,5 @@
+-- optional: 
+-- a small set of pre-inserted rows (e.g. a handful of known app_ids)
+-- so you can develop and test queries against a fresh database 
+-- without waiting for the real pipeline to run first.
+-- Not load-bearing for the project — just a dev convenience.
